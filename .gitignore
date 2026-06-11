@@ -1,0 +1,17 @@
+# Python build artifacts inside the service subdirectories
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Local secrets / env
+.env
+.env.local
+
+# OS / editor artifacts
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo

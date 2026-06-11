@@ -1,0 +1,5 @@
+cohere
+fastapi
+uvicorn
+pydantic
+requests
